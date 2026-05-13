@@ -1,0 +1,9 @@
+# Eclipse
+.metadata/
+bin/
+
+# Java
+*.class
+
+# macOS
+.DS_Store
